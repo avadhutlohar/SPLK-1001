@@ -1,0 +1,2467 @@
+[
+  {
+    "id": 1,
+    "question": "Which search string only returns events from hostWWW3?",
+    "options": [
+      "A.",
+      "B. host=WWW3",
+      "B.",
+      "C. host=WWW*",
+      "C.",
+      "D. Host=WWW3"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 2,
+    "question": "By default, how long does Splunk retain a search job?",
+    "options": [
+      "A. \n 10 Minutes",
+      "B. \n 15 Minutes",
+      "C. \n1 Day",
+      "D. \n7 Days"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Extendjoblifetimes",
+    "topic": "Searching"
+  },
+  {
+    "id": 3,
+    "question": "What must be done before an automatic lookup can be created? (Choose all that apply.)",
+    "options": [
+      "A. \nThe lookup command must be used.",
+      "B. \nThe lookup definition must be created.",
+      "C. \nThe lookup file must be uploaded to Splunk.",
+      "D. \nThe lookup file must be verified using the inputlookup command."
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Knowledge/DefineanautomaticlookupinSplun\nkWeb",
+    "topic": "Knowledge Objects"
+  },
+  {
+    "id": 4,
+    "question": "Which of the following Splunk components typically resides on the machines where data\noriginates?",
+    "options": [
+      "A. \nIndexer",
+      "B. \nForwarder",
+      "C. \nSearch head",
+      "D. \nDeployment server"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 5,
+    "question": "What determines the scope of data that appears in a scheduled report?",
+    "options": [
+      "A. \nAll data accessible to the User role will appear in the report.",
+      "B. \n All data accessible to the owner of the report will appear in the report.",
+      "C. \nAll data accessible to all users will appear in the report until the next time the report is run.",
+      "D. \nThe owner of the report can configure permissions so that the report uses either the User role or\nthe owner\u2019s profile at run time."
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Report/Managereportpermissions",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 6,
+    "question": "When writing searches in Splunk, which of the following is true about Booleans?",
+    "options": [
+      "A. \nThey must be lowercase.",
+      "B. \nThey must be uppercase.",
+      "C. \nThey must be in quotations.",
+      "D. \nThey must be in parentheses."
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 7,
+    "question": "Which of the following searches would return events with failure in index netfw or warn or critical in\nindex netops?",
+    "options": [
+      "A. \n (index=netfw failure) AND index=netops warn OR critical",
+      "B. \n (index=netfw failure) OR (index=netops (warn OR critical))",
+      "C. \n(index=netfw failure) AND (index=netops (warn OR critical))",
+      "D. \n(index=netfw failure) OR index=netops OR (warn OR critical)"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Aboutsubsearches",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 8,
+    "question": "Select the answer that displays the accurate placing of the pipe in the following search string:\n \n \nindex=security sourcetype=access_* status=200 stats count by price",
+    "options": [
+      "A. \n index=security sourcetype=access_* status=200 stats | count by price",
+      "B. \n index=security sourcetype=access_* status=200 | stats count by price",
+      "C. \nindex=security sourcetype=access_* status=200 | stats count | by price",
+      "D. \nindex=security sourcetype=access_* | status=200 | stats count by price"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 9,
+    "question": "Which of the following constraints can be used with the top command?",
+    "options": [
+      "A. \nlimit",
+      "B. \nuseperc",
+      "C. \naddtotals",
+      "D. \n fieldcount"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://answers.splunk.com/answers/339141/how-to-use-top-command-or-stats-with-\nsort-results.html",
+    "topic": "Searching"
+  },
+  {
+    "id": 10,
+    "question": "When editing a dashboard, which of the following are possible options? (Choose all that apply.)",
+    "options": [
+      "A. \nAdd an output.",
+      "B. \nExport a dashboard panel.",
+      "C. \nModify the chart type displayed in a dashboard panel.",
+      "D. \nDrag a dashboard panel to a different location on the dashboard."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 11,
+    "question": "When running searches, command modifiers in the search string are displayed in what color?",
+    "options": [
+      "A. \nRed",
+      "B. \nBlue",
+      "C. \nOrange",
+      "D. \nHighlighted"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Parsingsearches",
+    "topic": "Searching"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following represents the Splunk recommended naming convention for dashboards?",
+    "options": [
+      "A. \nDescription_Group_Object",
+      "B. \nGroup_Description_Object",
+      "C. \nGroup_Object_Description",
+      "D. \nObject_Group_Description"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Knowledge/Developnamingconventionsforkn\nowledgeobjecttitles",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 13,
+    "question": "How can search results be kept longer than 7 days?",
+    "options": [
+      "A. \nBy scheduling a report.",
+      "B. \nBy creating a link to the job.",
+      "C. \nBy changing the job settings.",
+      "D. \nBy changing the time range picker to more than 7 days."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Extendjoblifetimes",
+    "topic": "Searching"
+  },
+  {
+    "id": 14,
+    "question": "Which of the following is a Splunk search best practice?",
+    "options": [
+      "A. \nFilter as early as possible.",
+      "B. \nNever specify more than one index.",
+      "C. \nInclude as few search terms as possible.",
+      "D. \nUse wildcards to return more search results."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 15,
+    "question": "When looking at a dashboard panel that is based on a report, which of the following is true?",
+    "options": [
+      "A. \n\n You can modify the search string in the panel, and you can change and configure the\nvisualization.",
+      "B. \nYou can modify the search string in the panel, but you cannot change and configure the\nvisualization.",
+      "C. \nYou cannot modify the search string in the panel, but you can change and configure the\nvisualization.",
+      "D. \nYou cannot modify the search string in the panel, and you cannot change and configure the\nvisualization."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Viz/WorkingWithDashboardPanels",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 16,
+    "question": "Which of the following are common constraints of the top command?",
+    "options": [
+      "A. \n limit, count",
+      "B. \n limit, showpercent",
+      "C. \nlimits, countfield",
+      "D. \nshowperc, countfield"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 17,
+    "question": "When displaying results of a search, which of the following is true about line charts?",
+    "options": [
+      "A. \nLine charts are optimal for single and multiple series.",
+      "B. \nLine charts are optimal for single series when using Fast mode.",
+      "C. \nLine charts are optimal for multiple series with 3 or more columns.",
+      "D. \nLine charts are optimal for multiseries searches with at least 2 or more columns."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Viz/LineAreaCharts",
+    "topic": "Searching"
+  },
+  {
+    "id": 18,
+    "question": "How are events displayed after a search is executed?",
+    "options": [
+      "A. \nIn chronological order.",
+      "B. \nRandomly by default.",
+      "C. \nIn reverse chronological order.",
+      "D. \nAlphabetically according to field name."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is true about user account settings and preferences?",
+    "options": [
+      "A. \nSearch & Reporting is the only app that can be set as the default application.",
+      "B. \nFull names can only be changed by accounts with a Power User or Admin role.",
+      "C. \nTime zones are automatically updated based on the setting of the computer accessing Splunk.",
+      "D. \nFull name, time zone, and default app can be defined by clicking the login name in the Splunk bar."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 20,
+    "question": "What is a primary function of a scheduled report?",
+    "options": [
+      "A. \nAuto-detect changes in performance.",
+      "B. \nAuto-generated PDF reports of overall data trends.",
+      "C. \nRegularly scheduled archiving to keep disk space use low.",
+      "D. \nTriggering an alert in your Splunk instance when certain conditions are met."
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Report/Schedulereports",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 21,
+    "question": "After running a search, what effect does clicking and dragging across the timeline have?",
+    "options": [
+      "A. \n\nExecutes a new search.",
+      "B. \nFilters current search results.",
+      "C. \nMoves to past or future events.",
+      "D. \nExpands the time range of the search."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Usethetimeline",
+    "topic": "Searching"
+  },
+  {
+    "id": 22,
+    "question": "Which command is used to review the contents of a specified static lookup file?",
+    "options": [
+      "A. \nlookup",
+      "B. \ncsvlookup",
+      "C. \ninputlookup",
+      "D. \noutputlookup"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Knowledge Objects"
+  },
+  {
+    "id": 23,
+    "question": "What must be done in order to use a lookup table in Splunk?",
+    "options": [
+      "A. \nThe lookup must be configured to run automatically.",
+      "B. \nThe contents of the lookup file must be copied and pasted into the search bar.",
+      "C. \nThe lookup file must be uploaded to Splunk and a lookup definition must be created.",
+      "D. \nThe lookup file must be uploaded to the etc/apps/lookups folder for automatic ingestion."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Knowledge Objects"
+  },
+  {
+    "id": 24,
+    "question": "When sorting on multiple fields with the sort command, what delimiter can be used between the\nfield names in the search?",
+    "options": [
+      "A. \n|",
+      "B. \n$",
+      "C. \n!",
+      "D. \n,"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/SearchReference/Sort",
+    "topic": "Searching"
+  },
+  {
+    "id": 25,
+    "question": "Which time range picker configuration would return real-time events for the past 30 seconds?",
+    "options": [
+      "A. \nPreset - Relative: 30-seconds ago",
+      "B. \nRelative - Earliest: 30-seconds ago, Latest: Now",
+      "C. \nReal-time - Earliest: 30-seconds ago, Latest: Now",
+      "D. \nAdvanced - Earliest: 30-seconds ago, Latest: Now"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Selecttimerangestoapply",
+    "topic": "General"
+  },
+  {
+    "id": 26,
+    "question": "What is the correct syntax to count the number of events containing a vendor_action field?",
+    "options": [
+      "A. \ncount stats vendor_action",
+      "B. \ncount stats (vendor_action)",
+      "C. \nstats count (vendor_action)",
+      "D. \nstats vendor_action (count)"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 27,
+    "question": "What is one benefit of creating dashboard panels from reports?",
+    "options": [
+      "A. \nAny newly created dashboard will include that report.",
+      "B. \n\nThere are no benefits to creating dashboard panels from reports.",
+      "C. \nIt makes the dashboard more efficient because it only has to run one search string.",
+      "D. \nAny change to the underlying report will affect every dashboard that utilizes that report."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 28,
+    "question": "By default, which of the following fields would be listed in the fields sidebar under interesting\nFields?",
+    "options": [
+      "A. \nhost",
+      "B. \nindex",
+      "C. \nsource",
+      "D. \nsourcetype"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://answers.splunk.com/answers/185864/selected-fields-in-fields-side-bar.html",
+    "topic": "General"
+  },
+  {
+    "id": 29,
+    "question": "Which of the following statements about case sensitivity is true?",
+    "options": [
+      "A. \nBoth field names and field values ARE case sensitive.",
+      "B. \n\nField names ARE case sensitive; field values are NOT.",
+      "C. \nField values ARE case sensitive; field names ARE NOT.",
+      "D. \nBoth field names and field values ARE NOT case sensitive."
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://answers.splunk.com/answers/65/are-field-values-case-sensitive.html",
+    "topic": "General"
+  },
+  {
+    "id": 30,
+    "question": "What does the rare command do?",
+    "options": [
+      "A. \nReturns the least common field values of a given field in the results.",
+      "B. \nReturns the most common field values of a given field in the results.",
+      "C. \nReturns the top 10 field values of a given field in the results.",
+      "D. \nReturns the lowest 10 field values of a given field in the results."
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/SearchReference/Rare",
+    "topic": "Searching"
+  },
+  {
+    "id": 31,
+    "question": "When an alert action is configured to run a script, Splunk must be able to locate the script.\n \n \nWhich is one of the directories Splunk will look in to find the script?",
+    "options": [
+      "A. \n$SPLUNK_HOME/bin/scripts",
+      "B. \n$SPLUNK_HOME/etc/scripts",
+      "C. \n$SPLUNK_HOME/bin/etc/scripts",
+      "D. \n$SPLUNK_HOME/etc/scripts/bin"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Alert/Configuringscriptedalerts",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 32,
+    "question": "Which Boolean operator is always implied between two search terms, unless otherwise specified?",
+    "options": [
+      "A. \nOR",
+      "B. \nNOT",
+      "C. \nAND",
+      "D. \nXOR"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Booleanexpressions",
+    "topic": "Searching"
+  },
+  {
+    "id": 33,
+    "question": "What does the values function of the stats command do?",
+    "options": [
+      "A. \nLists all values of a given field.",
+      "B. \nLists unique values of a given field.",
+      "C. \nReturns a count of unique values for a given field.",
+      "D. \nReturns the number of events that match the search."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 34,
+    "question": "Which stats command function provides a count of how many unique values exist for a given field\nin the result set?",
+    "options": [
+      "A. \ndc(field)",
+      "B. \ncount(field)",
+      "C. \ncount-by(field)",
+      "D. \ndistinct-count(field)"
+    ],
+    "answer": "A",
+    "explanation": "Reference: Reference:\nhttps://docs.splunk.com/Documentation/Splunk/7.2.6/Search/Usethestatscommandandfunctions",
+    "topic": "Searching"
+  },
+  {
+    "id": 35,
+    "question": "A collection of items containing things such as data inputs, UI elements, and knowledge objects is\nknown as what?",
+    "options": [
+      "A. \n\nAn app",
+      "B. \nJSON",
+      "C. \nA role",
+      "D. \nAn enhanced solution"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 36,
+    "question": "Which statement is true about Splunk alerts?",
+    "options": [
+      "A. \nAlerts are based on searches that are either run on a scheduled interval or in real-time.",
+      "B. \nAlerts are based on searches and when triggered will only send an email notification.",
+      "C. \nAlerts are based on searches and require cron to run on scheduled interval.",
+      "D. \nAlerts are based on searches that are run exclusively as real-time."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 37,
+    "question": "What is the purpose of using a by clause with the stats command?",
+    "options": [
+      "A. \nTo group the results by one or more fields.",
+      "B. \nTo compute numerical statistics on each field.",
+      "C. \nTo specify how the values in a list are delimited.",
+      "D. \nTo partition the input data based on the split-by fields."
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/SearchReference/Stats#1._Compare_the_dif\nference_between_using_the_stats_and_chart_commands",
+    "topic": "Searching"
+  },
+  {
+    "id": 38,
+    "question": "How do you add or remove fields from search results?",
+    "options": [
+      "A. \nUse field +to add and field -to remove.",
+      "B. \nUse table +to add and table -to remove.",
+      "C. \nUse fields +to add and fields \u2013to remove.",
+      "D. \nUse fields Plus to add and fields Minus to remove."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/SearchReference/Fields",
+    "topic": "Searching"
+  },
+  {
+    "id": 39,
+    "question": "A field exists in search results, but isn\u2019t being displayed in the fields sidebar.\n \n \nHow can it be added to the fields sidebar?",
+    "options": [
+      "A. \nClick All Fields and select the field to add it to Selected Fields.",
+      "B. \nClick Interesting Fields and select the field to add it to Selected Fields.",
+      "C. \nClick Selected Fields and select the field to add it to Interesting Fields.",
+      "D. \nThis scenario isn\u2019t possible because all fields returned from a search always appear in the fields\nsidebar."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 40,
+    "question": "In the fields sidebar, which character denotes alphanumeric field values?",
+    "options": [
+      "A. \n#",
+      "B. \n%",
+      "C. \na",
+      "D. \na#"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 41,
+    "question": "What is the main requirement for creating visualizations using the Splunk UI?",
+    "options": [
+      "A. \n\nYour search must transform event data into Excel file format first.",
+      "B. \nYour search must transform event data into XML formatted data first.",
+      "C. \nYour search must transform event data into statistical data tables first.",
+      "D. \nYour search must transform event data into JSON formatted data first."
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 42,
+    "question": "What syntax is used to link key/value pairs in search strings?",
+    "options": [
+      "A. \naction+purchase",
+      "B. \naction=purchase",
+      "C. \naction | purchase",
+      "D. \naction equal purchase"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 43,
+    "question": "What user interface component allows for time selection?",
+    "options": [
+      "A. \nTime summary",
+      "B. \nTime range picker",
+      "C. \nSearch time picker",
+      "D. \nData source time statistics"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 44,
+    "question": "Which of the following searches will return results where fail, 400, and error exist in every event?",
+    "options": [
+      "A. \nerror AND (fail AND 400)",
+      "B. \nerror OR (fail and 400)",
+      "C. \nerror AND (fail OR 400)",
+      "D. \nerror OR fail OR 400"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 45,
+    "question": "When placed early in a search, which command is most effective at reducing search execution\ntime?",
+    "options": [
+      "A. \ndedup",
+      "B. \n\nrename",
+      "C. \nsort -",
+      "D. \nfields +"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 46,
+    "question": "Which of the following is the most efficient filter for running searches in Splunk?",
+    "options": [
+      "A. \nTime",
+      "B. \nFast mode",
+      "C. \nSourcetype",
+      "D. \nSelected Fields"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 47,
+    "question": "How does Splunk determine which fields to extract from data?",
+    "options": [
+      "A. \nSplunk only extracts the most interesting data from the last 24 hours.",
+      "B. \nSplunk only extracts fields users have manually specified in their data.",
+      "C. \nSplunk automatically extracts any fields that generate interesting visualizations.",
+      "D. \nSplunk automatically discovers many fields based on sourcetype and key/value pairs found in the\ndata."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 48,
+    "question": "Which of the following file types is an option for exporting Splunk search results?",
+    "options": [
+      "A. \nPDF",
+      "B. \nJSON",
+      "C. \nXLS",
+      "D. \nRTF"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Search/ExportdatausingSplunkWeb",
+    "topic": "Searching"
+  },
+  {
+    "id": 49,
+    "question": "What syntax is used to link key/value pairs in search strings?",
+    "options": [
+      "A. \nParentheses",
+      "B. \n@ or # symbols",
+      "C. \nQuotation marks",
+      "D. \nRelational operators such as =, <, or >"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 50,
+    "question": "Which search string returns a filed containing the number of matching events and names that field\nEvent Count?",
+    "options": [
+      "A. \nindex=security failure | stats sum as \u201cEvent Count\u201d",
+      "B. \nindex=security failure | stats count as \u201cEvent Count\u201d",
+      "C. \nindex=security failure | stats count by \u201cEvent Count\u201d",
+      "D. \nindex=security failure | stats dc(count) as \u201cEvent Count\u201d"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 51,
+    "question": "Which search would return events from the access_combined sourcetype?",
+    "options": [
+      "A. \nSourcetype=access_combined",
+      "B. \nSourcetype=Access_Combined",
+      "C. \n\nsourcetype=Access_Combined",
+      "D. \nSOURCETYPE=access_combined"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 52,
+    "question": "Which of the following index searches would provide the most efficient search performance?",
+    "options": [
+      "A. \nindex=*",
+      "B. \nindex=web OR index=s*",
+      "C. \n(index=web OR index=sales)",
+      "D. \n*index=sales AND index=web*"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 53,
+    "question": "What is a suggested Splunk best practice for naming reports?",
+    "options": [
+      "A. \nReports are best named using many numbers so they can be more easily sorted.",
+      "B. \nUse a consistent naming convention so they are easily separated by characteristics such as group\nand object.",
+      "C. \nName reports as uniquely as possible with no overlap to differentiate them from one another.",
+      "D. \nAny naming convention is fine as long as you keep an external spreadsheet to keep track."
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 54,
+    "question": "In a deployment with multiple indexes, what will happen when a search is run and an index is not\nspecified in the search string?",
+    "options": [
+      "A. \nNo events will be returned.",
+      "B. \nSplunk will prompt you to specify an index.",
+      "C. \nAll non-indexed events to which the user has access will be returned.",
+      "D. \nEvents from every index searched by default to which the user has access will be returned."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 55,
+    "question": "When looking at a statistics table, what is one way to drill down to see the underlying events?",
+    "options": [
+      "A. \nCreating a pivot table.",
+      "B. \nClicking on the visualizations tab.",
+      "C. \nViewing your report in a dashboard.",
+      "D. \n\nClicking on any field value in the table."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 56,
+    "question": "In the Splunk interface, the list of alerts can be filtered based on which characteristics?",
+    "options": [
+      "A. \nApp, Owner, Severity, and Type",
+      "B. \nApp, Owner, Priority, and Status",
+      "C. \nApp, Dashboard, Severity, and Type",
+      "D. \nApp, Time Window, Type, and Severity"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Alert/Reviewtriggeredalerts",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 57,
+    "question": "What are the steps to schedule a report?",
+    "options": [
+      "A. \nAfter saving the report, click Schedule.",
+      "B. \nAfter saving the report, click Event Type.",
+      "C. \nAfter saving the report, click Scheduling.",
+      "D. \nAfter saving the report, click Dashboard Panel."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 58,
+    "question": "In the fields sidebar, what indicates that a field is numeric?",
+    "options": [
+      "A. \nA number to the right of the field name.",
+      "B. \nA # symbol to the left of the field name.",
+      "C. \nA lowercase n to the left of the field name.",
+      "D. \nA lowercase n to the right of the field name."
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 59,
+    "question": "Which of the following are functions of the stats command?",
+    "options": [
+      "A. \ncount, sum, add",
+      "B. \ncount, sum, less",
+      "C. \nsum, avg, values",
+      "D. \nsum, values, table"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 60,
+    "question": "At index time, in which field does Splunk store the timestamp value?",
+    "options": [
+      "A. \n time",
+      "B. \n _time",
+      "C. \n EventTime",
+      "D. \n timestamp"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.6/Data/HowSplunkextractstimestamps",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 61,
+    "question": "Which of the following is a best practice when writing a search string?",
+    "options": [
+      "A. \nInclude all formatting commands before any search terms.",
+      "B. \nInclude at least one function as this is a search requirement.",
+      "C. \nInclude the search terms at the beginning of the search string.",
+      "D. \nAvoid using formatting clauses, as they add too much overhead."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 62,
+    "question": "What type of search can be saved as a report?",
+    "options": [
+      "A. \nAny search can be saved as a report.",
+      "B. \nOnly searches that generate visualizations.",
+      "C. \nOnly searches containing a transforming command.",
+      "D. \nOnly searches that generate statistics or visualizations."
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchTutorial/Aboutsavingandsharingreport\ns#Save_a_search_as_a_report",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 63,
+    "question": "What can be included in the All Fields option in the sidebar?",
+    "options": [
+      "A. \nDashboards",
+      "B. \nMetadata only",
+      "C. \nNon-interesting fields",
+      "D. \nField descriptions"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/Knowledge/ExtractfieldsinteractivelywithIFX#\nAccess_the_field_extractor_from_the_All_Fields_dialog_box",
+    "topic": "General"
+  },
+  {
+    "id": 64,
+    "question": "When viewing the results of a search, what is an Interesting Field?",
+    "options": [
+      "A. \nA field that appears in any event.",
+      "B. \nA field that appears in every event.",
+      "C. \nA field that appears in the top 10 events.",
+      "D. \nA field that appears in at least 20% of the events."
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchTutorial/Usefieldstosearch",
+    "topic": "Searching"
+  },
+  {
+    "id": 65,
+    "question": "When a Splunk search generates calculated data that appears in the Statistics tab, in what\nformats can the results be exported?",
+    "options": [
+      "A. \nCSV, JSON, PDF",
+      "B. \nCSV, XML, JSON",
+      "C. \nRaw Events, XML, JSON",
+      "D. \n\nRaw Events, CSV, XML, JSON"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/Search/Exportsearchresults",
+    "topic": "Searching"
+  },
+  {
+    "id": 66,
+    "question": "Which search matches the events containing the terms \u201cerror\u201d and \u201cfail\u201d?",
+    "options": [
+      "A. \nindex=security Error Fail",
+      "B. \nindex=security error OR fail",
+      "C. \nindex=security \u201cerror failure\u201d",
+      "D. \nindex=security NOT error NOT fail"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchReference/Search",
+    "topic": "Searching"
+  },
+  {
+    "id": 67,
+    "question": "Which of the following is an option after clicking an item in search results?",
+    "options": [
+      "A. \nSaving the item to a report.",
+      "B. \nAdding the item to the search.",
+      "C. \nAdding the item to a dashboard.",
+      "D. \n\nSaving the Search to a JSON file."
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 68,
+    "question": "Which of the following fields is stored with the events in the index?",
+    "options": [
+      "A. \nuser",
+      "B. \nsource",
+      "C. \nlocation",
+      "D. \nsourceIp"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://answers.splunk.com/answers/609626/is-there-a-way-to-check-if-makeresults-\nstored-the.html",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 69,
+    "question": "Which of the following is the recommended way to create multiple dashboards displaying data\nfrom the same search?",
+    "options": [
+      "A. \nSave the search as a report and use it in multiple dashboards as needed.",
+      "B. \nSave the search as a dashboard panel for each dashboard that needs the data.",
+      "C. \nSave the search as a scheduled alert and use it in multiple dashboards as needed.",
+      "D. \nExport the results of the search to an XML file and use the file as the basis of the dashboards."
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://answers.splunk.com/answers/231429/can-i-have-multiple-panels-using-the-\nsame-inline-s.html",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 70,
+    "question": "What does the following specified time range do?\n \n \nearliest=-72h@h latest=@d",
+    "options": [
+      "A. \nLook back 3 days ago and prior.",
+      "B. \nLook back 72 hours, up to one day ago.",
+      "C. \nLook back 72 hours, up to the end of today.",
+      "D. \nLook back from 3 days ago, up to the beginning of today."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://answers.splunk.com/answers/149904/find-earliest-and-latest-event-per-day-for-\na-time-range.html",
+    "topic": "General"
+  },
+  {
+    "id": 71,
+    "question": "Which events will be returned by the following search string?\n \n \nhost=www3 status=503",
+    "options": [
+      "A. \nAll events that either have a host of www3 or a status of 503.",
+      "B. \nAll events with a host of www3 that also have a status of 503.",
+      "C. \nWe need more information; we cannot tell without knowing the time range.",
+      "D. \nWe need more information; a search cannot be run without specifying an index."
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://answers.splunk.com/answers/617772/why-am-i-getting-a-http-503-error-when-\nusing-threa.html",
+    "topic": "Searching"
+  },
+  {
+    "id": 72,
+    "question": "What does the stats command do?",
+    "options": [
+      "A. \nAutomatically correlates related fields.",
+      "B. \nConverts field values into numerical values.",
+      "C. \nCalculates statistics on data that matches the search criteria.",
+      "D. \nAnalyzes numerical fields for their ability to predict another discrete field."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchReference/Stats",
+    "topic": "Searching"
+  },
+  {
+    "id": 73,
+    "question": "Which is primary function of the timeline located under the search bar?",
+    "options": [
+      "A. \nTo differentiate between structured and unstructured events in the data.",
+      "B. \nTo sort the events returned by the search command in chronological order.",
+      "C. \nTo zoom in and zoom out, although this does not change the scale of the chart.",
+      "D. \nTo show peaks and/or valleys in the timeline, which can indicate spikes in activity or downtime."
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchTutorial/Startsearching",
+    "topic": "Searching"
+  },
+  {
+    "id": 74,
+    "question": "What can be configured using the Edit Job Settings menu?",
+    "options": [
+      "A. \nExport the result to CSV format.",
+      "B. \nAdd the Job results to a dashboard.",
+      "C. \nSchedule the Job to re-run in 10 minutes.",
+      "D. \nChange Job Lifetime from 10 minutes to 7 days."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 75,
+    "question": "Which command is used to validate a lookup file?",
+    "options": [
+      "A. \n| lookup products.csv",
+      "B. \n\ninputlookup products.csv",
+      "C. \n| inputlookup products.csv",
+      "D. \n| lookup_definition products.csv"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchReference/Inputlookup",
+    "topic": "Knowledge Objects"
+  },
+  {
+    "id": 76,
+    "question": "Which statement is true about the top command?",
+    "options": [
+      "A. \nIt returns the top 10 results.",
+      "B. \nIt displays the output in table format.",
+      "C. \nIt returns the count and percent columns per row.",
+      "D. \nAll of the above."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 77,
+    "question": "How can another user gain access to a saved report?",
+    "options": [
+      "A. \nThe owner of the report can edit permissions from the Edit dropdown.",
+      "B. \nOnly users with an Admin or Power User role can access other users\u2019 reports.",
+      "C. \nAnyone can access any reports marked as public within a shared Splunk deployment.",
+      "D. \nThe owner of the report must clone the original report and save it to their user account."
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/Report/Managereportpermissions",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 78,
+    "question": "What is the primary use for the rare command?",
+    "options": [
+      "A. \nTo sort field values in descending order.",
+      "B. \nTo return only fields containing five of fewer values.",
+      "C. \nTo find the least common values of a field in a dataset.",
+      "D. \nTo find the fields with the fewest number of values across a dataset."
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchReference/Rare",
+    "topic": "Searching"
+  },
+  {
+    "id": 79,
+    "question": "What happens when a field is added to the Selected Fields list in the fields sidebar?",
+    "options": [
+      "A. \nSplunk will re-run the search job in Verbose Mode to prioritize the new Selected Field.",
+      "B. \nSplunk will highlight related fields as a suggestion to add them to the Selected Fields list.",
+      "C. \nCustom selections will replace the Interesting Fields that Splunk populated into the list at search\ntime.",
+      "D. \nThe selected field and its corresponding values will appear underneath the events in the search\nresults."
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchTutorial/Usefieldstosearch",
+    "topic": "General"
+  },
+  {
+    "id": 80,
+    "question": "By default, which of the following is a Selected Field?",
+    "options": [
+      "A. \naction",
+      "B. \nclientip",
+      "C. \ncategoryId",
+      "D. \nsourcetype"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/SearchTutorial/Usefieldstosearch#Specify_a\ndditional_selected_fields",
+    "topic": "General"
+  },
+  {
+    "id": 81,
+    "question": "According to Splunk best practices, which placement of the wildcard results in the most efficient\nsearch?",
+    "options": [
+      "A. \n\nf*il",
+      "B. \n*fail",
+      "C. \nfail*",
+      "D. \n*fail*"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 82,
+    "question": "Which command automatically returns percent and count columns when executing searches?",
+    "options": [
+      "A. \ntop",
+      "B. \nstats",
+      "C. \ntable",
+      "D. \npercent"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/Search/Aboutsubsearches",
+    "topic": "Searching"
+  },
+  {
+    "id": 83,
+    "question": "Which of the following describes lookup files?",
+    "options": [
+      "A. \nLookup fields cannot be used in searches.",
+      "B. \nLookups contain static data available in the index.",
+      "C. \nLookups add more fields to results returned by a search.",
+      "D. \nLookups pull data at index time and add them to search results."
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.3.1/Knowledge/Aboutlookupsandfieldactions",
+    "topic": "Knowledge Objects"
+  },
+  {
+    "id": 84,
+    "question": "Which search string is the most efficient?",
+    "options": [
+      "A. \n\u201cfailed password\u201d",
+      "B. \n\u201cfailed password\u201d*",
+      "C. \nindex=* \u201cfailed password\u201d",
+      "D. \nindex=security \u201cfailed password\u201d"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 85,
+    "question": "Which search string matches only events with the status_code of 404?",
+    "options": [
+      "A. \nstatus_code!=404",
+      "B. \nstatus_code>=400",
+      "C. \nstatus_code<=404",
+      "D. \nstatus_code>403 status_code<405"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 86,
+    "question": "_______________ transforms raw data into events and distributes the results into an index.",
+    "options": [
+      "A. \nIndex",
+      "B. \nSearch Head",
+      "C. \nIndexer",
+      "D. \nForwarder"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 87,
+    "question": "Documentations for Splunk can be found at docs.splunk.com",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 88,
+    "question": "Which component of Splunk is primarily responsible for saving data?",
+    "options": [
+      "A. \nSearch Head",
+      "B. \nHeavy Forwarder",
+      "C. \nIndexer",
+      "D. \nUniversal Forwarder"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 89,
+    "question": "Universal forwarder is recommended for forwarding the logs to indexers.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 90,
+    "question": "Splunk apps are used for following (Choose three.):",
+    "options": [
+      "A. \nDesigned to cater numerous use cases and empower Splunk.",
+      "B. \nWe can not install Splunk App.",
+      "C. \nAllows multiple workspaces for different use cases/user roles.",
+      "D. \nIt is collection of different Splunk config files like data inputs, UI and Knowledge Object."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 91,
+    "question": "Three basic components of Splunk are (Choose three.):",
+    "options": [
+      "A. \nForwarders",
+      "B. \nDeployment Server",
+      "C. \nIndexer",
+      "D. \nKnowledge Objects\n \nE. \nIndex\n \nF. \nSearch Head"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 92,
+    "question": "What is Splunk?",
+    "options": [
+      "A. \nSplunk is a software platform to search, analyze and visualize the machine-generated data.",
+      "B. \nDatabase management tool.",
+      "C. \nSecurity Information and Event Management (SIEM).",
+      "D. \nCloud based application that help in analyzing logs."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 93,
+    "question": "We should use heavy forwarder for sending event-based data to Indexers.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 94,
+    "question": "Splunk Enterprise is used as a Scalable service in Splunk Cloud.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 95,
+    "question": "Which component of Splunk let us write SPL query to find the required data?",
+    "options": [
+      "A. \nForwarders",
+      "B. \nIndexer",
+      "C. \nHeavy Forwarders",
+      "D. \nSearch head"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 96,
+    "question": "All components are installed and administered in Splunk Enterprise on-premise.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 97,
+    "question": "Log filtering/parsing can be done from _____________.",
+    "options": [
+      "A. \nIndex Forwarders (IF)",
+      "B. \nUniversal Forwarders (UF)",
+      "C. \nSuper Forwarder (SF)",
+      "D. \nHeavy Forwarders (HF)"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 98,
+    "question": "Which is the default app for Splunk Enterprise?",
+    "options": [
+      "A. \nSplunk Enterprise Security Suite",
+      "B. \nSearching and Reporting",
+      "C. \nReporting and Searching",
+      "D. \nSplunk apps for Security"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 100,
+    "question": "Portal for Splunk apps can be accessed through www.splunkbase.com",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 101,
+    "question": "Splunk shows data in __________________.",
+    "options": [
+      "A. \nASCII Character order.",
+      "B. \nReverse chronological order.",
+      "C. \nAlphanumeric order.",
+      "D. \nChronological order."
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 102,
+    "question": "Which of the following can be used as wildcard search in Splunk?",
+    "options": [
+      "A. \n=",
+      "B. \n>",
+      "C. \n!",
+      "D. \n*"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 103,
+    "question": "What result will you get with following search index=test sourcetype=\"The_Questionnaire_P*\" ?",
+    "options": [
+      "A. \nthe_questionnaire _pedia",
+      "B. \nthe_questionnaire pedia",
+      "C. \nthe_questionnaire_pedia",
+      "D. \nthe_questionnaire Pedia"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 104,
+    "question": "Prefix wildcards might cause performance issues.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 105,
+    "question": "Machine data can be in structured and unstructured format.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 106,
+    "question": "Field names are case sensitive.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 107,
+    "question": "Splunk internal fields contains general information about events and starts from underscore i.e. _ .",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 108,
+    "question": "How many main user roles do you have in Splunk?",
+    "options": [
+      "A. \n2",
+      "B. \n4",
+      "C. \n1",
+      "D. \n3"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 109,
+    "question": "Which of the following are Splunk premium enhanced solutions? (Choose three.)",
+    "options": [
+      "A. \nSplunk User Behavior Analytics (UBA)",
+      "B. \nSplunk IT Service Intelligence (ITSI)",
+      "C. \nSplunk Enterprise Security (ES)",
+      "D. \nSplunk Analytics Security (AS)"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 110,
+    "question": "Fields are searchable name and value pairings that differentiates one event from another.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 111,
+    "question": "Splunk extracts fields from event data at index time and at search time.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.3/SearchTutorial/Usefieldstosearch",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 112,
+    "question": "Field values are case sensitive.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 113,
+    "question": "Splunk indexes the data on the basis of timestamps.",
+    "options": [
+      "A. \n\nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/7.2.3/Data/Aboutdefaultfields",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 114,
+    "question": "______________ is the default web port used by Splunk.",
+    "options": [
+      "A. \n8089",
+      "B. \n8000",
+      "C. \n8080",
+      "D. \n443"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 115,
+    "question": "Which of the following statements are correct about Search & Reporting App? (Choose three.)",
+    "options": [
+      "A. \nCan be accessed by Apps > Search & Reporting.",
+      "B. \nProvides default interface for searching and analyzing logs.",
+      "C. \nEnables the user to create knowledge object, reports, alerts and dashboards.",
+      "D. \nIt only gives us search functionality."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 116,
+    "question": "Parsing of data can happen both in HF and Indexer.",
+    "options": [
+      "A. \nOnly HF",
+      "B. \nNo",
+      "C. \nYes"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 117,
+    "question": "Monitor option in Add Data provides _______________.",
+    "options": [
+      "A. \nOnly continuous monitoring.",
+      "B. \nOnly One-time monitoring.",
+      "C. \nNone of the above.",
+      "D. \nBoth One-time and continuous monitoring."
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 118,
+    "question": "License Meter runs before data compression.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 119,
+    "question": "Forward Option gather and forward data to indexers over a receiving port from remote machines.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 120,
+    "question": "You can on-board data to Splunk using following means (Choose four.):",
+    "options": [
+      "A. \nProps",
+      "B. \nCLI",
+      "C. \nSplunk Web",
+      "D. \nsavedsearches.conf\n \nE. \nSplunk apps and add-ons\n \nF. \nindexes.conf\n \nG. \ninputs.conf\n \nH. \nmetadata.conf"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 121,
+    "question": "Data sources being opened and read applies to:",
+    "options": [
+      "A. \nNone of the above",
+      "B. \nIndexing Phase",
+      "C. \nParsing Phase",
+      "D. \nInput Phase\n \nE. \nLicense Metering"
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 122,
+    "question": "Select the correct option that applies to Index time processing (Choose three.).",
+    "options": [
+      "A. \nIndexing",
+      "B. \nSearching",
+      "C. \nParsing",
+      "D. \nSettings\n \nE. \nInput"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 123,
+    "question": "Splunk automatically determines the source type for major data types.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 124,
+    "question": "Parsing of data can happen both in HF and UF.",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 125,
+    "question": "Upload option creates inputs.conf",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 126,
+    "question": "Splunk index time process can be broken down into __________ phases.",
+    "options": [
+      "A. \n3",
+      "B. \n2",
+      "C. \n4",
+      "D. \n1"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 128,
+    "question": "Uploading local files though Upload options index the file only once.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 129,
+    "question": "Which of the statements are correct about HF? (Choose three.)",
+    "options": [
+      "A. \nParsing",
+      "B. \nMasking",
+      "C. \nSearching",
+      "D. \nForwarding"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 130,
+    "question": "Where does Licensing meter happen?",
+    "options": [
+      "A. \nIndexer",
+      "B. \nParsing",
+      "C. \nHeavy Forwarder",
+      "D. \nInput"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 131,
+    "question": "Matching search terms are highlighted.",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 132,
+    "question": "Beginning parentheses is automatically highlighted to guide you on the presence of complimenting\nparentheses.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 133,
+    "question": "Zoom Out and Zoom to Selection re-executes the search.",
+    "options": [
+      "A. \nNo",
+      "B. \n\nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 134,
+    "question": "Every Search in Splunk is also called _____________.",
+    "options": [
+      "A. \nNone of the above",
+      "B. \nJob",
+      "C. \nSearch Only"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 135,
+    "question": "Matching of parentheses is a feature of Splunk Assistant.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 136,
+    "question": "Search Assistant is enabled by default in the SPL editor with compact settings.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 137,
+    "question": "What is Search Assistant in Splunk?",
+    "options": [
+      "A. \nIt is only available to Admins.",
+      "B. \nSuch feature does not exist in Splunk.",
+      "C. \nShows options to complete the search string."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 138,
+    "question": "@ Symbol can be used in advanced time unit option.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 139,
+    "question": "The new data uploaded in Splunk are shown in ________________.",
+    "options": [
+      "A. \nReal-time",
+      "B. \n10 Minutes",
+      "C. \nOvernight Download",
+      "D. \n30 Minutes"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 141,
+    "question": "You can change the App context in Input setting.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 142,
+    "question": "The default host name used in Inputs general settings can not be changed.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 143,
+    "question": "Events in Splunk are automatically segregated using data and time.",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 144,
+    "question": "You are able to create new Index in Data Input settings.",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 145,
+    "question": "Splunk Parses data into individual events, extracts time, and assigns metadata.",
+    "options": [
+      "A. \nFalse",
+      "B. \nTrue"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 146,
+    "question": "Which of the statements is correct regarding click and drag option in timeline?",
+    "options": [
+      "A. \nThe new result after selecting the range by dragging filters the events and displays the most\nrecent first.",
+      "B. \nThere is no functionality like click and drag in Splunk's timeline.",
+      "C. \nUsing this option executes a new query.",
+      "D. \nThis doesn't execute a new query."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 147,
+    "question": "Which symbol is used to snap the time?",
+    "options": [
+      "A. \n@",
+      "B. \n&",
+      "C. \n*",
+      "D. \n#"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 148,
+    "question": "Which of the statements are correct? (Choose three.)",
+    "options": [
+      "A. \nZoom to selection: Narrows the time range and re-executes the search.",
+      "B. \nZoom to selection: Narrows the time range and doesn't re-executes the search.",
+      "C. \nFormat Timeline: Hides or shows the timeline in different views.",
+      "D. \nZoom-Out: Expands the time focus and doesn't re-executes the search.\n \nE. \nZoom-out: Expands the time focus and re-executes the search."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 149,
+    "question": "There are three different search modes in Splunk (Choose three.):",
+    "options": [
+      "A. \nAutomatic",
+      "B. \nSmart",
+      "C. \nFast",
+      "D. \nVerbose"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 150,
+    "question": "Select the statements that are true for timeline in Splunk (Choose four.):",
+    "options": [
+      "A. \nTimeline shows distribution of events specified in the time range in the form of bars.",
+      "B. \nSingle click to see the result for particular time period.",
+      "C. \nYou can click and drag across the bar for selecting the range.",
+      "D. \nThis is default view and you can't make any changes to it.\n \nE. \nYou can hover your mouse for details like total events, time and date."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 151,
+    "question": "Keywords are highlighted when you mouse over search results and you can click this search result\nto (Choose three.):",
+    "options": [
+      "A. \nOpen new search.",
+      "B. \nExclude the item from search.",
+      "C. \nNone of the above.",
+      "D. \nAdd the item to search."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 152,
+    "question": "You can view the search result in following format (Choose three.):",
+    "options": [
+      "A. \nTable",
+      "B. \nRaw",
+      "C. \nPie Chart",
+      "D. \nList"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 153,
+    "question": "Snapping rounds down to the nearest specified unit.",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 154,
+    "question": "Data summary button just below the search bar gives you the following (Choose three.):",
+    "options": [
+      "A. \nHosts",
+      "B. \nSourcetypes",
+      "C. \nSources",
+      "D. \nIndexes"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 155,
+    "question": "What options do you get after selecting timeline? (Choose four.)",
+    "options": [
+      "A. \nZoom to selection",
+      "B. \nFormat Timeline",
+      "C. \nDeselect",
+      "D. \nDelete\n \nE. \nZoom Out"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 156,
+    "question": "At the time of searching the start time is 03:35:08.\n \n \nWill it look back to 03:00:00 if we use -30m@h in searching?",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 157,
+    "question": "Can you stop or pause the searching?",
+    "options": [
+      "A. \nNo",
+      "B. \nYes"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 158,
+    "question": "You can also specify a time range in the search bar. You can use the following for beginning and\nending for a time range (Choose two.):",
+    "options": [
+      "A. \nNot possible to specify time manually in Search query",
+      "B. \nend=",
+      "C. \nstart=",
+      "D. \nearliest=\n \nE. \n\nlatest="
+    ],
+    "answer": "D",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 159,
+    "question": "Which all time unit abbreviations can you include in Advanced time range picker? (Choose seven.)",
+    "options": [
+      "A. \nh",
+      "B. \nday",
+      "C. \nmon",
+      "D. \nyr\n \nE. \ny\n \nF. \nw\n \nG. \nweek\n \nH. \nd\n \nI. \ns\n \nJ. \nm"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 160,
+    "question": "Interesting fields are the fields that have at least 20% of resulting fields.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 161,
+    "question": "How to make Interesting field into a selected field?",
+    "options": [
+      "A. \nClick field in field sidebar -> click YES on the pop-up dialog on upper right side -> check now field\nshould be visible in the list of selected fields.",
+      "B. \nNot possible.",
+      "C. \nOnly CLI changes will enable it.",
+      "D. \nClick Settings -> Find field option -> Drop down select field -> enable selected field -> check now\nfield should be visible in the list of selected fields."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 162,
+    "question": "Field names are case sensitive and field value are not.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 163,
+    "question": "!= and NOT are same arguments.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 164,
+    "question": "Query - status != 100:",
+    "options": [
+      "A. \nWill return event where status field exist but value of that field is not 100.",
+      "B. \nWill return event where status field exist but value of that field is not 100 and all events where\nstatus field doesn't exist.",
+      "C. \nWill get different results depending on data."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 165,
+    "question": "NOT status = 100:",
+    "options": [
+      "A. \nWill display result depending on the data.",
+      "B. \nWill return event where status field exist but value of that field is not 100.",
+      "C. \nWill return event where status field exist but value of that field is not 100 and all events where\nstatus field doesn't exist."
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 166,
+    "question": "Will the queries following below get the same result?\n \n \n1. index=log sourcetype=error_log status !=100\n \n2. index=log sourcetype=error_log NOT status =100",
+    "options": [
+      "A. \nYes",
+      "B. \nNo"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 167,
+    "question": "Select the best options for \"search best practices\" in Splunk:\n \n(Choose five.)",
+    "options": [
+      "A. \nSelect the time range always.",
+      "B. \nTry to specify index values.",
+      "C. \nInclude as many search terms as possible.",
+      "D. \nNever select time range.\n \nE. \nTry to use * with every search term.\n \nF. \nInclusion is generally better than exclusion.\n \nG. \nTry to keep specific search terms."
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 168,
+    "question": "The better way of writing search query for index is:",
+    "options": [
+      "A. \nindex=a index=b",
+      "B. \n(index=a OR index=b)",
+      "C. \nindex=(a & b)",
+      "D. \n\nindex = a, b"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Indexes & Performance"
+  },
+  {
+    "id": 169,
+    "question": "Put query into separate lines where | (Pipes) are used by selecting following options.",
+    "options": [
+      "A. \nCTRL + Enter",
+      "B. \nShift + Enter",
+      "C. \nSpace + Enter",
+      "D. \nALT + Enter"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 170,
+    "question": "Fields are searchable key value pairs in your event data.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 171,
+    "question": "Selected fields are a set of configurable fields displayed for each event.",
+    "options": [
+      "A. \nTrue",
+      "B. \nFalse"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "General"
+  },
+  {
+    "id": 172,
+    "question": "Following are the time selection option while making search: \n \n(Choose all that apply.)",
+    "options": [
+      "A. \nDate & Time Range",
+      "B. \nAdvanced",
+      "C. \nDate Range",
+      "D. \nPresets\n \nE. \nRelative"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 173,
+    "question": "Search Language Syntax in Splunk can be broken down into the following components. (Choose\nall that apply.)",
+    "options": [
+      "A. \nSearch term",
+      "B. \nCommand",
+      "C. \nPipe",
+      "D. \nFunctions\n \nE. \nArguments\n \nF. \nClause"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 174,
+    "question": "When saving a search directly to a dashboard panel instead of saving as a report first, which of\nthe following is created?",
+    "options": [
+      "A. \nCloned panel",
+      "B. \nInline panel",
+      "C. \nReport panel",
+      "D. \nPrebuilt panel"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/Search/Savingsearches",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 175,
+    "question": "Which of the following statements describes a search job?",
+    "options": [
+      "A. \nOnce a search job begins, it cannot be stopped",
+      "B. \nA search job can only be paused when less than 50% of events are returned",
+      "C. \nA search job can only be stopped when less than 50% of events are returned",
+      "D. \nOnce a search job begins, it can be stopped or paused at any point in time"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://answers.splunk.com/answers/329699/why-does-my-search-head-cluster-\ncaptain-start-dele-1.html",
+    "topic": "Searching"
+  },
+  {
+    "id": 176,
+    "question": "Which search will return only events containing the word \u201cerror\u201d and display the results as a table\nthat includes the fields named action, src, and dest?",
+    "options": [
+      "A. \nerror | table action, src, dest",
+      "B. \nerror | tabular action, src, dest",
+      "C. \nerror | stats table action, src, dest",
+      "D. \nerror | table column=action column=src column=dest"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/SearchReference/search",
+    "topic": "Searching"
+  },
+  {
+    "id": 177,
+    "question": "Which of the following reports is available in the Fields window?",
+    "options": [
+      "A. \nTop values by time",
+      "B. \nRare values by time",
+      "C. \nEvents with top value fields",
+      "D. \nEvents with rare value fields"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 178,
+    "question": "In the Search and Reporting app, which tab displays timecharts and bar charts?",
+    "options": [
+      "A. \nEvents",
+      "B. \nPatterns",
+      "C. \nStatistics",
+      "D. \nVisualization"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.2/Search/Aboutreportingcommands",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 179,
+    "question": "What will always appear in the Selected Fields list?",
+    "options": [
+      "A. \nindex",
+      "B. \naction",
+      "C. \nclientip",
+      "D. \nsourcetype"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/SearchTutorial/Usefieldstosearch",
+    "topic": "General"
+  },
+  {
+    "id": 180,
+    "question": "What is the correct way to use a time range specifier in the search bar so that the search looks\nback 2 hours?",
+    "options": [
+      "A. \nlatest=-2h",
+      "B. \nearliest=-2h",
+      "C. \nlatest=-2hour@d",
+      "D. \nearliest=-2hour@d"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/Search/Specifytimemodifiersinyoursearch",
+    "topic": "Searching"
+  },
+  {
+    "id": 181,
+    "question": "Which of the following is a Splunk internal field?",
+    "options": [
+      "A. \n_raw",
+      "B. \nhost",
+      "C. \n_host",
+      "D. \nindex"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Splexicon:Internalfield",
+    "topic": "General"
+  },
+  {
+    "id": 182,
+    "question": "Which command will rename action to Customer Action?",
+    "options": [
+      "A. \n| rename action = CustomerAction",
+      "B. \n| rename Action as \u201cCustomer Action\u201d",
+      "C. \n| rename Action to \u201cCustomer Action\u201d",
+      "D. \n| rename action as \u201cCustomer Action\u201d"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://answers.splunk.com/answers/610038/understanding-command-in-search.html",
+    "topic": "Searching"
+  },
+  {
+    "id": 183,
+    "question": "Which of the following is the most efficient search?",
+    "options": [
+      "A. \nindex=* \u201cfailed password\u201d",
+      "B. \n\u201cfailed password\u201d index=*",
+      "C. \n(index=* OR index=security) \u201cfailed password\u201d",
+      "D. \nindex=security \u201cfailed password\u201d"
+    ],
+    "answer": "A",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 184,
+    "question": "Which of the following is a correct way to limit search results to display the 5 most common values\nof a field?",
+    "options": [
+      "A. \n| rare top=5",
+      "B. \n| top rare=5",
+      "C. \n| top limit=5",
+      "D. \n| rare limit=5"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/SplunkCloud/latest/SearchReference/Top",
+    "topic": "Searching"
+  },
+  {
+    "id": 185,
+    "question": "When viewing results of a search job from the Activity menu, which of the following is displayed?",
+    "options": [
+      "A. \nNew events based on the current time range picker",
+      "B. \nThe same events based on the current time range picker",
+      "C. \nThe same events from when the original search was executed",
+      "D. \nNew events in addition to the same events from the original search"
+    ],
+    "answer": "C",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 186,
+    "question": "What is a quick, comprehensive way to learn what data is present in a Splunk deployment?",
+    "options": [
+      "A. \nReview Splunk reports",
+      "B. \nRun ./splunk show",
+      "C. \nClick Data Summary in Splunk Web",
+      "D. \nSearch index=* sourcetype=* host=*"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/InheritedDeployment/Yourdata",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 187,
+    "question": "Assuming a user has the capability to edit reports, which of the following are editable?",
+    "options": [
+      "A. \nAcceleration, schedule, permissions",
+      "B. \nThe report\u2019s name, schedule, permissions",
+      "C. \nThe report\u2019s name, acceleration, schedule",
+      "D. \nThe report\u2019s name, acceleration, permissions"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/Report/Createandeditreports",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 188,
+    "question": "Which of the following is a metadata field assigned to every event in Splunk?",
+    "options": [
+      "A. \nhost",
+      "B. \nowner",
+      "C. \nbytes",
+      "D. \naction"
+    ],
+    "answer": "A",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/Data/Assignmetadatatoeventsdynamically",
+    "topic": "General"
+  },
+  {
+    "id": 189,
+    "question": "What are the two most efficient search filters?",
+    "options": [
+      "A. \n_time and host",
+      "B. \n_time and index",
+      "C. \nhost and sourcetype",
+      "D. \nindex and sourcetype"
+    ],
+    "answer": "B",
+    "explanation": "",
+    "topic": "Searching"
+  },
+  {
+    "id": 190,
+    "question": "Which of the following is the best way to create a report that shows the last 24 hours of events?",
+    "options": [
+      "A. \nUse earliest=-1d@d latest=@d",
+      "B. \nSet a real-time search over a 24-hour window",
+      "C. \nUse the time range picket to select \u201cYesterday\u201d",
+      "D. \nUse the time range picker to select \u201cLast 24 hours\u201d"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://answers.splunk.com/answers/153100/how-to-get-the-event-count-for-the-last-\n24-hours-as-a-scheduled-report.html",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 191,
+    "question": "When is the pipe character, I, used in search strings?",
+    "options": [
+      "A. \nBefore clauses. For example: stats sum(bytes) | by host",
+      "B. \nBefore commands. For example: | stats sum(bytes) by host",
+      "C. \nBefore arguments. For example: stats sum| (bytes) by host",
+      "D. \nBefore functions. For example: stats |sum(bytes) by host"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/Search/Aboutsearchlanguagesyntax#Quotes\n_and_escaping_characters",
+    "topic": "Searching"
+  },
+  {
+    "id": 192,
+    "question": "How can results from a specified static lookup file be displayed?",
+    "options": [
+      "A. \nlookup command",
+      "B. \ninputlookup command",
+      "C. \nSettings > Lookups > Input",
+      "D. \nSettings > Lookups > Upload"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://answers.splunk.com/answers/30376/how-to-display-the-contents-of-a-lookup-\nfile.html",
+    "topic": "Knowledge Objects"
+  },
+  {
+    "id": 193,
+    "question": "In the Fields sidebar, what does the number directly to the right of the field name indicate?",
+    "options": [
+      "A. \nThe value of the field",
+      "B. \nThe number of values for the field",
+      "C. \nThe number of unique values for the field",
+      "D. \nThe numeric non-unique values of the field"
+    ],
+    "answer": "C",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/SearchTutorial/Usefieldstosearch",
+    "topic": "General"
+  },
+  {
+    "id": 194,
+    "question": "What is the default lifetime of every Splunk search job?",
+    "options": [
+      "A. \nAll search jobs are saved for 10 days",
+      "B. \nAll search jobs are saved for 10 hours",
+      "C. \nAll search jobs are saved for 10 weeks",
+      "D. \nAll search jobs are saved for 10 minutes"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.3/Search/Extendjoblifetimes",
+    "topic": "Searching"
+  },
+  {
+    "id": 195,
+    "question": "Which search will return the 15 least common field values for the dest_ip field?",
+    "options": [
+      "A. \nsourcetype=firewall | rare num=15 dest_ip",
+      "B. \nsourcetype=firewall | rare last=15 dest_ip",
+      "C. \nsourcetype=firewall | rare count=15 dest_ip",
+      "D. \nsourcetype=firewall | rare limit=15 dest_ip"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.4/SearchReference/Rare#:~:text=The%20rare\n%20command%20is%20a,the%20limit%20argument%20is%2010",
+    "topic": "Searching"
+  },
+  {
+    "id": 196,
+    "question": "When is an alert triggered?",
+    "options": [
+      "A. \nWhen Splunk encounters a syntax error in a search",
+      "B. \nWhen a trigger action meets the predefined conditions",
+      "C. \nWhen an event in a search matches up with a data model",
+      "D. \nWhen results of a search meet a specifically defined condition"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://books.google.com.pk/books?id=sNwkBQAAQBAJ&pg=PT525&lpg=PT525&dq=splunk+aler\nt+triggered+When+results+of+a+search+meet+a+specifically+defined+condition&source=bl&ots=\navtEx5luxo&sig=ACfU3U1ZVob_j9nU243Te2vhqwxI3YvJuA&hl=en&sa=X&ved=2ahUKEwjm48rm\nkfXoAhUlMewKHb_FAbkQ6AEwB3oECBYQJg",
+    "topic": "Reports & Dashboards"
+  },
+  {
+    "id": 197,
+    "question": "What are the three main Splunk components?",
+    "options": [
+      "A. \nSearch head, GPU, streamer",
+      "B. \nSearch head, indexer, forwarder",
+      "C. \nSearch head, SQL database, forwarder",
+      "D. \nSearch head, SSD, heavy weight agent"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://www.edureka.co/blog/splunk-architecture/",
+    "topic": "Splunk Infrastructure"
+  },
+  {
+    "id": 198,
+    "question": "Which statement describes field discovery at search time?",
+    "options": [
+      "A. \nSplunk automatically discovers only numeric fields",
+      "B. \nSplunk automatically discovers only alphanumeric fields",
+      "C. \nSplunk automatically discovers only manually configured fields",
+      "D. \nSplunk automatically discovers only fields directly related to the search results"
+    ],
+    "answer": "D",
+    "explanation": "Reference: https://docs.splunk.com/Documentation/Splunk/8.0.2/Search/Changethesearchmode",
+    "topic": "Searching"
+  },
+  {
+    "id": 199,
+    "question": "Which Field/Value pair will return only events found in the index named security?",
+    "options": [
+      "A. \nIndex=Security",
+      "B. \nindex=Security",
+      "C. \nIndex=security",
+      "D. \nindex!=Security"
+    ],
+    "answer": "B",
+    "explanation": "Reference: https://answers.splunk.com/answers/712164/why-are-the-wineventlogssecurity-\nindexing-in-diffe.html",
+    "topic": "Indexes & Performance"
+  }
+]
